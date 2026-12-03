@@ -3,8 +3,8 @@
 ## The task
 
 You trade the WETH/USDC pool of Aerodrome on Base in a backtest over 13 days and 3 hours of its
-recorded history, 2026-11-06 21:00 to 11-20 00:00 UTC: The arbitrary number of days and hours is
-because this stretch of data has consistent pool contract settings. Alongside it you get the best
+recorded history, 2026-11-06 21:00 to 11-20 00:00 UTC. This seemingly arbitrary time window is 
+chosen for its consistent pool contract settings. Alongside it you get the best
 bid and ask of the Binance ETHUSDT perpetual for the same period. You trade only by swapping on
 the pool; Binance is information only.
 
