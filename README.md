@@ -18,16 +18,15 @@ that is not in `data/`.
 
 ## The idea
 
-You are to develop a trading strategy that runs on the given backtest engine. However, we want to
-make it clear: what you hand in is the starting point of a short conversation with us, in which
-you walk us through it. The assignment itself is not a contest for the highest score. We want to
-learn about your reasoning: what you look at first, what you choose to pursue, what you leave out,
-and why. There are no correct or incorrect approaches, and no good or bad final scores.
+You are to develop a trading strategy; however, we want to make clear: what you hand in is the
+starting point of a conversation, in which you walk us through it. The assignment itself is not a
+contest for the highest score. We want to learn about your reasoning: what you look at first, what
+you choose to pursue, what you leave out, and why. There are no correct or incorrect approaches,
+and the score is not the important factor.
 
-Plan for 2 to 3 hours, and stop there. You will not get to everything, and you are not expected
-to. Moreover, you will not be able to work out all the ideas you might have, nor are you expected
-to write out every possible further optimization as "if I had more time". The scope is wide and
-time is limited: prioritization is strongly advised.
+Plan for 2 to 3 hours, and stop there. You will not get to everything, nor work out every idea,
+and a long "if I had more time" list is not needed. The scope is wide and time is limited:
+prioritize.
 
 The method is yours, and so are the tools. AI tools are allowed and expected.
 
@@ -59,9 +58,8 @@ If it prints a result line within a minute, everything works.
 2. **A report**, PDF or Markdown, at most 3 pages including plots: insights from the data, the
    strategy performance review, and what you would do next with more time or more data.
 3. **Your research code**, in a folder `research/`: the scripts, plots, notebooks, and tables
-   you've used, dead ends included. Basically all created artifacts while working through the
-   assignment. Include a short `README.md` explaining the folder: what can be found where. Leave
-   the data out; we have it.
+   you've used, dead ends included: everything you made along the way. Include a short
+   `README.md` explaining the folder: what can be found where. Leave the data out; we have it.
 4. **Your AI sessions, whole**: the `submission/` folder that the session-log skill writes. At the
    end, ask your AI tool to follow `skills/session-log/SKILL.md`, or run
    `python3 skills/session-log/scripts/export_sessions.py --project .` yourself. It copies every
