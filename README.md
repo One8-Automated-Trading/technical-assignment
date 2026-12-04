@@ -20,8 +20,21 @@ We ask for three things:
 3. **Continuity review** Thirteen days is a small sample of one market. How much of your
    strategy performance do you expect to hold beyond these days, and why?
 
-Plan for 2 to 3 hours. The method is yours, and so are the tools. AI tools are allowed and
-expected.
+We evaluate your strategy, as you hand it in, on a holdout: data of the same pool and perpetual
+that is not in `data/`.
+
+## What we are looking for
+
+This is a test of how you think, not a contest for the highest result. We want to see how you
+reason: what you look at first, what you choose to do and what to leave out, and why. What you
+hand in is the starting point of a short conversation with us, in which you walk us through it.
+
+Plan for 2 to 3 hours, and stop there. You will not get to everything, and you are not expected
+to: prioritise. Assumptions are fine; state them. Where something needed more time, say so, and
+say what you would have done with it: the ideas you did not get to and the directions you would
+have pursued, most important first.
+
+The method is yours, and so are the tools. AI tools are allowed and expected.
 
 ## What to read, what to use, what to ignore
 
@@ -49,7 +62,7 @@ If it prints a result line within a minute, everything works.
    `python3 -m backtest <file>` from this folder, on the engine as shipped. It may import your own
    modules from the same folder; include them.
 2. **A report**, PDF or Markdown, at most 2 pages: the three points of "The task", and what you
-   would try next if you had more data.
+   would do next with more time or more data.
 3. **Your research code**, in a folder `research/`: the scripts and notebooks behind every number,
    table and chart in the report, dead ends included. A short `README.md` in it says which file
    produces which result, how to run it, and what it needs beyond the standard library. Leave the
