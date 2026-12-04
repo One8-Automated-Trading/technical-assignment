@@ -13,26 +13,21 @@ which keeps its size until the end. Your result is the change in value of all th
 (`RULES.md`, "Your book and your result"). Only this start is fixed: how much risk you take from
 there is yours to choose, and to justify in your report.
 
-We ask for three things:
-
-1. **A strategy** that runs on the backtest engine.
-2. **Strategy performance review** How well does your strategy perform? What tradeoffs did you make?
-3. **Continuity review** Thirteen days is a small sample of one market. How much of your
-   strategy performance do you expect to hold beyond these days, and why?
-
 We evaluate your strategy, as you hand it in, on a holdout: data of the same pool and perpetual
 that is not in `data/`.
 
-## What we are looking for
+## The idea
 
-This is a test of how you think, not a contest for the highest result. We want to see how you
-reason: what you look at first, what you choose to do and what to leave out, and why. What you
-hand in is the starting point of a short conversation with us, in which you walk us through it.
+You are to develop a trading strategy that runs on the given backtest engine. However, we want to
+make it clear: what you hand in is the starting point of a short conversation with us, in which
+you walk us through it. The assignment itself is not a contest for the highest score. We want to
+learn about your reasoning: what you look at first, what you choose to pursue, what you leave out,
+and why. There are no correct or incorrect approaches, and no good or bad final scores.
 
 Plan for 2 to 3 hours, and stop there. You will not get to everything, and you are not expected
-to: prioritise. Assumptions are fine; state them. Where something needed more time, say so, and
-say what you would have done with it: the ideas you did not get to and the directions you would
-have pursued, most important first.
+to. Moreover, you will not be able to work out all the ideas you might have, nor are you expected
+to write out every possible further optimization as "if I had more time". The scope is wide and
+time is limited: prioritization is strongly advised.
 
 The method is yours, and so are the tools. AI tools are allowed and expected.
 
@@ -61,12 +56,12 @@ If it prints a result line within a minute, everything works.
 1. **Your strategy**: a file with `make_strategy()`, like the example. It runs with
    `python3 -m backtest <file>` from this folder, on the engine as shipped. It may import your own
    modules from the same folder; include them.
-2. **A report**, PDF or Markdown, at most 2 pages: the three points of "The task", and what you
-   would do next with more time or more data.
-3. **Your research code**, in a folder `research/`: the scripts and notebooks behind every number,
-   table and chart in the report, dead ends included. A short `README.md` in it says which file
-   produces which result, how to run it, and what it needs beyond the standard library. Leave the
-   data out; we have it.
+2. **A report**, PDF or Markdown, at most 3 pages including plots: insights from the data, the
+   strategy performance review, and what you would do next with more time or more data.
+3. **Your research code**, in a folder `research/`: the scripts, plots, notebooks, and tables
+   you've used, dead ends included. Basically all created artifacts while working through the
+   assignment. Include a short `README.md` explaining the folder: what can be found where. Leave
+   the data out; we have it.
 4. **Your AI sessions, whole**: the `submission/` folder that the session-log skill writes. At the
    end, ask your AI tool to follow `skills/session-log/SKILL.md`, or run
    `python3 skills/session-log/scripts/export_sessions.py --project .` yourself. It copies every
